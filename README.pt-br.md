@@ -6,7 +6,7 @@
 
 ### Desenvolvedor Full Stack · Web, Mobile & CMS Customizado
 
-Desenvolvedor Full Stack baseado no Rio de Janeiro, Brasil, focado em aplicações web escaláveis, aplicativos mobile multiplataforma, APIs RESTful e soluções WordPress avançadas. Atualmente atuando na **Sulivam Softwares** e entregando projetos end-to-end como **Freelancer**, unindo fundamentos sólidos de engenharia com **Desenvolvimento Assistido por IA (Spec-Driven Development)**.
+Desenvolvedor Full Stack baseado no Rio de Janeiro, Brasil, focado em aplicações web escaláveis, aplicativos mobile multiplataforma, APIs RESTful e soluções WordPress avançadas, unindo fundamentos sólidos de engenharia com **Desenvolvimento Assistido por IA (Spec-Driven Development)**.
 
 <p>
   <a href="https://www.linkedin.com/in/vittor-franceschi" target="_blank">
@@ -22,7 +22,7 @@ Desenvolvedor Full Stack baseado no Rio de Janeiro, Brasil, focado em aplicaçõ
 ### O que eu construo
 
 - **Web & Mobile** — SPAs e aplicativos mobile multiplataforma com **Angular**, **Ionic**, **React**, **Next.js** e **TypeScript**.
-- **Back-End & APIs** — Sistemas web sob medida, APIs RESTful, fluxos de autenticação, webhooks e armazenamento em nuvem com **Node.js**, **Express** e **PostgreSQL (Prisma ORM)**.
+- **Back-End & APIs** — Sistemas web sob medida, APIs RESTful, fluxos de autenticação, webhooks e armazenamento em nuvem com **Node.js**, **NestJS**, **Express** e **PostgreSQL (Prisma ORM)**.
 - **WordPress Avançado & PHP** — Soluções corporativas e institucionais com temas e plugins próprios, Custom Post Types, hooks e integrações via REST API.
 
 ---
@@ -45,6 +45,7 @@ Desenvolvedor Full Stack baseado no Rio de Janeiro, Brasil, focado em aplicaçõ
 
 <p>
   <img src="https://img.shields.io/badge/Node.js-161B22?style=for-the-badge&logo=nodedotjs&logoColor=339933" alt="Node.js" />
+  <img src="https://img.shields.io/badge/NestJS-161B22?style=for-the-badge&logo=nestjs&logoColor=E0234E" alt="NestJS" />
   <img src="https://img.shields.io/badge/Express-161B22?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
   <img src="https://img.shields.io/badge/PHP-161B22?style=for-the-badge&logo=php&logoColor=777BB4" alt="PHP" />
   <img src="https://img.shields.io/badge/WordPress-161B22?style=for-the-badge&logo=wordpress&logoColor=21759B" alt="WordPress" />
@@ -54,7 +55,6 @@ Desenvolvedor Full Stack baseado no Rio de Janeiro, Brasil, focado em aplicaçõ
 
 <p>
   <img src="https://img.shields.io/badge/PostgreSQL-161B22?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MySQL-161B22?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL" />
   <img src="https://img.shields.io/badge/Prisma-161B22?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
 </p>
 
